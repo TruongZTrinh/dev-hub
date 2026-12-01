@@ -1,0 +1,9 @@
+# Preview validation — 0.1.0
+
+Recorded 2026-12-01 on Windows. Nine fixture tests, strict TypeScript and production main/renderer builds passed. Tests cover bounded discovery, nested project families, ignored junctions, documentation authorization, persistence, changed-script rejection, Git metadata, redaction, real synthetic pnpm tasks, concurrent family rejection, port conflicts and owned stopping.
+
+`scripts/verify-electron.mjs` passed against actual Electron with synthetic projects, including a path containing `&`. It exercises workspace selection, favorites, escaped docs, context copy with a test clipboard stub, invalid template rejection, cancelled and approved native script confirmation, real task output/completion, explicit Git status, dev-server launch, family conflict, occupied port and stop. It checks renderer Node absence and sandbox/isolation preferences. No real project scripts were run. No personal clipboard was changed.
+
+Six rendered light/dark states at 360/768/1440 pixels passed axe with no reported violations or page errors: [receipt](electron-validation.json), `screenshots/workspace-*.png`. Desktop light and phone dark screenshots were reviewed. Automated axe does not replace assistive-technology testing.
+
+The versioned Windows folder contains Electron, bundled UI and compiled host/preload. `windows-preview.json` hashes the executable and every app file; no owner Authenticode signature is claimed. Source Electron was exercised; packaged executable startup, real IDE/terminal launch, clean-machine toolchain detection, long-lived/detached process behavior and owner acceptance remain manual checks. Production-dependency audit reports zero known vulnerabilities for five production dependencies; this is not an audit of Electron or all development dependencies.

@@ -1,0 +1,13 @@
+# Architecture
+
+The independent application separates typed contracts, pure manifest/context/redaction helpers, authorized project discovery, owned processes, Electron host/preload and React UI. Runtime UI assets are bundled locally. It does not import another product's business logic or access their storage.
+
+Discovery is bounded to 10,000 folders, depth five and 300 projects; hidden folders, dependencies, build outputs, native trees and symlinks are skipped. Package manifests are bounded to 512 KB. Only fixed documentation names are readable, with a 256 KB limit and canonical-root revalidation. Stored workspace v1 contains root, favorites and recent project IDs; it does not grant permission to execute a script. No environment files or credential stores are scanned. Manifest metadata and context are not a secret scanner: use trusted workspaces.
+
+The renderer has no Node, filesystem or process API. Sandboxed context isolation, restrictive CSP and fixed sender-validated IPC expose indexed IDs and four template names. Native confirmation presents actual cwd and the current manifest script; the script is checked again after confirmation. Project scripts are arbitrary code supplied by the trusted project, so approval is a real execution boundary. Git uses a fixed read-only status invocation with hooks/fsmonitor disabled; it still requires trusting the selected repository and installed Git.
+
+TaskRunner serializes owned tasks in the same top-level project family and permits at most four families concurrently. Commands use a validated pnpm executable, fixed template and separately supplied cwd; no renderer shell strings. Output is limited to 64 KB per task in memory and common credential formats are redacted. Redaction is best effort: avoid tasks that print secrets. Closing asks to stop active tasks. Windows stopping addresses the registered live child PID tree; detached processes can escape ownership and external IDE/agent tasks are not supervised. No conflict enforcement is claimed for external edits.
+
+Port checks bind loopback briefly and report a snapshot; they never terminate a port owner. Explicit context copy includes manifest identifiers, stack and script names, without reading docs or environments automatically. IDE detection uses known local executable paths; terminal opening is a user action. Permissions, external navigation and extra windows are denied.
+
+Security model follows [Electron's security guidance](https://www.electronjs.org/docs/latest/tutorial/security) and [context isolation](https://www.electronjs.org/docs/latest/tutorial/context-isolation). CI definitions are prepared locally, with no hosted-run claim.

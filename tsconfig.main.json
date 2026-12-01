@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "rootDir": "src",
+    "outDir": "dist/main"
+  },
+  "include": [
+    "src/main.ts",
+    "src/projects.ts",
+    "src/tasks.ts",
+    "src/contracts.ts",
+    "src/domain.ts"
+  ]
+}

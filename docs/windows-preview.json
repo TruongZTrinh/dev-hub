@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "platform": "win32-x64",
+  "path": "artifacts\\windows\\dev-hub-0.1.0-win32-x64",
+  "exeSha256": "231ab12bb3b6dbe647855f969d282920a8544968510f6274311ba06da406a63d",
+  "appFilesSha256": {
+    "resources/app/dist/main/contracts.js": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+    "resources/app/dist/main/domain.js": "7e3192cc18f7e52dd1e5ff1ab14d7f89e4034be1e3d0c32664829b7038119fe8",
+    "resources/app/dist/main/main.js": "3362d359fcd2c57ba4b50cd71da3696e004882473c4bd674c4a11e8184dba6b1",
+    "resources/app/dist/main/preload.cjs": "f057e4109029c21b470c3ccfb41aca8181f69a728900104e201523aa70b099e1",
+    "resources/app/dist/main/projects.js": "809fc599fe9e533df8db0cfbc718ffd9f198e64d3e467ed6bf43e27eca3f23c9",
+    "resources/app/dist/main/tasks.js": "6e11e56503a0d4a118338058f1e35fcf2a7c0d459d5f9a52089d0f3cf9850881",
+    "resources/app/dist/renderer/assets/index-CInWEw2L.js": "d82c53938e6d0281d6e78aae59a860d0ef3442cb6c89c8c09bc25777e1cdaab2",
+    "resources/app/dist/renderer/assets/index-DBSO7rR1.css": "9520bf9880f491578d358c6ae156823b5569c804b41252459671956e0f7645fa",
+    "resources/app/dist/renderer/index.html": "6ae4850d1838effdef007045ed464fb144047d0e44f721be7c07d690a53d62ca",
+    "resources/app/package.json": "5531a52392b7472e0ab021dc9e8c8a81c830b4854348a577db76ecc555765902"
+  },
+  "signing": "bundled Electron runtime; no owner Authenticode signing",
+  "requiresNodeInstallationToOpen": false,
+  "requiresDevServer": false,
+  "taskToolchain": "Approved project scripts require the project's local Node/pnpm/tools.",
+  "sourceCommit": null
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-01",
+  "preferences": {
+    "nodeIntegration": false,
+    "contextIsolation": true,
+    "sandbox": true
+  },
+  "pageErrors": [],
+  "reports": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "violations": []
+    }
+  ],
+  "journeys": [
+    "authorized discovery",
+    "favorites",
+    "allowlisted docs keyboard",
+    "context without secrets/script bodies",
+    "reject arbitrary template",
+    "cancel approved task",
+    "run test and capture result",
+    "explicit Git status",
+    "run dev",
+    "family conflict",
+    "occupied port",
+    "stop owned tree"
+  ]
+}
