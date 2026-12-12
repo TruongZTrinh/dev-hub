@@ -9,3 +9,7 @@ Separate domain/metadata/process/native/UI code. Use synthetic project fixtures 
 ## GitHub source destination — December 12, 2026
 
 The owner supplied https://github.com/TruongZTrinh/dev-hub.git as the source destination. The repository is public. Local source preparation is authorized; automatic approval review requires explicit owner confirmation before exposing the prepared source, history and documentation publicly. No public push has occurred at this checkpoint. Preserve existing app behavior and preview artifacts. No personal data, credential material, binary release or website hosting is included.
+
+## Explicit owner confirmation — December 12, 2026
+
+The owner explicitly confirmed public publication of both apps, including source, full Git history, documentation and illustrative assets, to the supplied repositories. Public source push to https://github.com/TruongZTrinh/dev-hub.git is now authorized and supersedes the pending-confirmation checkpoint above. The scope excludes personal data, local backups, credentials, binary releases and hosting deployment.
