@@ -6,3 +6,12 @@ artifacts/
 test-results/
 *.log
 .env*
+
+# Private signing material and crash output never belong in source publication.
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.dmp
